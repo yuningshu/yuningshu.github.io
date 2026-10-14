@@ -23,7 +23,7 @@ repository               : "yuningshu/yuningshu.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.JPG"
+  avatar           : "profile.jpeg"
   name             : "Yuning Shu"
   pronouns         : # example: "she/her"  
   bio              : "Undergraduate student at the University of Chicago"
